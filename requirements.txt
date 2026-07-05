@@ -1,0 +1,15 @@
+# Version ranges (not hard pins) so pip picks wheels compatible with your
+# Python version. Tested on Python 3.11–3.14.
+
+# ---- Core ----
+streamlit>=1.40          # Recruiter dashboard UI
+anthropic>=0.39          # Claude AI (resume parsing + JD matching)
+python-dotenv>=1.0       # Load .env config
+pandas>=2.2              # Tables / dashboard data
+
+# ---- Document parsing (Step 2) ----
+pdfplumber>=0.11         # Extract text from PDF resumes
+python-docx>=1.1         # Extract text from DOCX resumes
+
+# ---- Interview scheduling (Step 8) ----
+ics>=0.7                 # Generate .ics calendar invites

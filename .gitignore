@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# App data
+.env
+data/db/*.sqlite
+data/db/*.sqlite-*
+data/uploads/*
+!data/uploads/.gitkeep
+data/calendar/*
+!data/calendar/.gitkeep
+*.log
+
+# OS
+.DS_Store
