@@ -204,3 +204,4 @@ and a full end-to-end pipeline run.
 - **Mock AI:** the offline `mock` engine (`core/mock_ai.py`) exists so the project
   runs and is testable without an API key or cost. Real Claude is one env flag away.
 - **Security:** secrets live only in `.env` (git-ignored); no keys are committed.
+# AI-resume-shortlisting-and-interview-scheduling
