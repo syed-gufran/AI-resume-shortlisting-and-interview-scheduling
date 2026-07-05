@@ -102,7 +102,7 @@ CANDIDATE PROFILE (JSON):
 
 
 # ---------------------------------------------------------------------------
-# BONUS — AI-generated interview questions (used on the candidate page)
+#  AI-generated interview questions (used on the candidate page)
 # ---------------------------------------------------------------------------
 
 INTERVIEW_QUESTIONS_SYSTEM = (
